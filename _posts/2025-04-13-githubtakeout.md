@@ -17,10 +17,9 @@ on [GitHub][github-repo] ([MIT licensed][mit-license]).
 
 ```console
 $ githubtakeout --help
-usage: githubtakeout [-h] [--dir DIR] [--pattern PATTERN] [--skip_pattern PATTERN]
-                     [--format {tar,zip,none}] [--gists] [--history]
-                     [--skip_forks] [--keep] [--list] [--token]
-                     username
+usage: githubtakeout [OPTIONS] [username]
+
+Backup and archive Git Repos and Gists from GitHub.
 
 positional arguments:
   username                 github username
@@ -33,6 +32,7 @@ options:
   --format {tar,zip,none}  archive format (default: zip)
   --gists                  include gists
   --history                include commit history and branches (.git directory)
+  --bare                   create bare repositories (no working files)
   --skip_forks             skip repos that are forks
   --keep                   keep repos after archiving
   --list                   list repos only
