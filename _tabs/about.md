@@ -6,7 +6,7 @@ redirect_from:
   - /about
 ---
 
-<!-- Hide the default heading so we can apply our own-->
+<!-- Hide the default heading so we can apply our own -->
 <style>
   h1 {
     display: none;
