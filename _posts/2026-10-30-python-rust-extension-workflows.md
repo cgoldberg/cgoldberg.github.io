@@ -159,7 +159,7 @@ seconds.
 
 <div style="text-align:left;">
   <img
-    src="/assets/img/posts/2026-10-30-treex-tox-uv.gif"
+    src="/assets/img/posts/2026-10-30_treex-tox-uv.gif"
     alt="tox video"
     width="600"
   >
